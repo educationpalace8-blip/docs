@@ -1,44 +1,39 @@
-# Mintlify Starter Kit
+# Kanhaiya Pandit — Developer Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+Android & Full-Stack Developer focused on production-grade mobile applications, document-processing systems, automation, and scalable web platforms.
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+## Engineering Focus
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+- **Android:** Kotlin, Jetpack Compose, Android SDK, modern lifecycle-aware architecture
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS
+- **Backend:** Python, FastAPI, Celery, REST APIs
+- **Data & Infrastructure:** PostgreSQL, Redis, Docker, Nginx
+- **Document Engineering:** PDF processing, conversion workflows, OCR, image/document automation
+- **Quality:** CI/CD, automated testing, observability, security hardening, maintainable architecture
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+## Current Areas of Work
 
-## Development
+- Production Android productivity and PDF tooling
+- Full-stack document-conversion SaaS architecture
+- Secure asynchronous file-processing pipelines
+- Developer tooling, automation, and AI-assisted engineering workflows
+- Mobile game development with Unity
 
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
+## Development Principles
 
-```
-npm i -g mint
-```
+I prefer systems that are:
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+- Reliable in production
+- Secure by default
+- Observable and testable
+- Performance-conscious
+- Easy to maintain and extend
+- Designed around clear user experience
 
-```
-mint dev
-```
+## About This Repository
 
-View your local preview at `http://localhost:3000`.
+This repository is used as a documentation workspace for technical notes, guides, API documentation, experiments, and engineering references.
 
-## Publishing changes
+---
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
-
-## Need help?
-
-### Troubleshooting
-
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
-
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
-- [Mintlify community](https://mintlify.com/community)
+**GitHub:** [educationpalace8-blip](https://github.com/educationpalace8-blip)
